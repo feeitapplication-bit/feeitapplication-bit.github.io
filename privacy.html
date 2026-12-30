@@ -1,116 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — FEEIT</title>
-  <meta name="description" content="Privacy Policy describing how FEEIT handles academy owner accounts, student records, security, backups, and Google Drive API usage.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEEIT — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the FEEIT fee and member management application and encrypted backup operations.">
+  <link rel="icon" type="image/svg+xml" href="assets/feeit-icon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">FEE<span class="brand-accent">IT</span></a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="index.html" aria-label="FEEIT Home">
+        <img class="brand-icon" src="assets/feeit-icon.svg" alt="" width="38" height="38">
+        <img class="brand-wordmark" src="assets/feeit-wordmark.svg" alt="FEEIT" width="84" height="30">
+      </a>
+
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a class="active" href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="mailto:feeitapplication@gmail.com">Contact</a>
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
       </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="legal-doc">
-    <div class="container">
-      <article class="legal-card">
-        <h1>Privacy Policy</h1>
-        <p class="legal-meta">Effective Date: December 30, 2026 &middot; Contact: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></p>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#features">Features</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a class="mobile-wa" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">Try FEEIT via WhatsApp</a>
+  </nav>
 
-        <p>
-          This Privacy Policy explains how <strong>FEEIT</strong> collects, stores, uses, and protects information
-          when academy owners and administrators use the FEEIT mobile application and related backup infrastructure.
-        </p>
+  <main class="container">
+    <section class="legal-hero">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 29, 2026 &middot; Contact: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></p>
+    </section>
 
-        <h2>1. Information We Collect</h2>
-        <ul>
-          <li>
-            <strong>Academy Owner &amp; Account Information:</strong> Name, academy name, academy category, email address,
-            WhatsApp/contact phone number, payment contact details (such as UPI ID and GPay number entered by the owner),
-            and authentication credentials managed through Supabase Auth. Passwords are never stored in plaintext.
-          </li>
-          <li>
-            <strong>Academy Operational Records Entered by Owners:</strong> Training batch/group details, student/member names,
-            phone numbers, optional guardian or joining details, daily attendance records, monthly fee records, payment amounts,
-            payment modes, generated receipt numbers, and reminder logs.
-          </li>
-          <li>
-            <strong>Support &amp; Activation Information:</strong> Activation status, subscription timestamps, and feedback or
-            support requests voluntarily submitted by the academy owner.
-          </li>
-        </ul>
+    <section class="legal-card">
+      <h2>1. Overview</h2>
+      <p>
+        FEEIT is an organization, sports academy, and member fee management application designed for academy administrators and coaches. This Privacy Policy explains what information is stored when using FEEIT, how it is protected, and how users can contact us or request account deletion.
+      </p>
 
-        <h2>2. How Information Is Used</h2>
-        <p>Data is used solely to provide and secure the FEEIT service:</p>
-        <ul>
-          <li>Authenticate academy owners and isolate each academy's records to its own authorized account.</li>
-          <li>Manage batches, student rosters, attendance, monthly fee calculations, and payment receipts.</li>
-          <li>Support administrator-initiated fee reminders or receipts shared through WhatsApp.</li>
-          <li>Verify academy activation, monthly subscription access, and maintain encrypted disaster-recovery backups.</li>
-        </ul>
+      <h2>2. Information Managed in the Application</h2>
+      <ul>
+        <li><strong>Administrator Account Data:</strong> Account email address, administrator name, academy name, category, and optional business payment/WhatsApp details entered by the academy owner.</li>
+        <li><strong>Organization Records:</strong> Groups/batches, student or member names, phone numbers, joining dates, attendance marks, fee payment amounts, payment modes, receipt numbers, and reminder initiation logs managed by the academy administrator.</li>
+        <li><strong>Support &amp; Feedback Submissions:</strong> Messages explicitly submitted through the in-app feedback feature or sent to <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.</li>
+      </ul>
 
-        <h2>3. Data Storage, Security &amp; Isolation</h2>
-        <ul>
-          <li>Cloud data is hosted on Supabase PostgreSQL with Row-Level Security (RLS) isolating each academy's records.</li>
-          <li>Network requests between the FEEIT app and backend services are encrypted in transit over HTTPS/TLS.</li>
-          <li>FEEIT does <strong>not</strong> sell personal data, show third-party advertisements, or share academy records with other academies.</li>
-        </ul>
+      <h2>3. How Information Is Used and Isolated</h2>
+      <p>
+        Data entered inside FEEIT is used solely to provide fee tracking, attendance recording, receipt generation, reminder preparation, and account authentication features for that specific academy. FEEIT uses authenticated database access and row-level isolation so one academy cannot view or modify another academy's records.
+      </p>
 
-        <h2>4. Google Drive API Usage (Encrypted Administrative Backups)</h2>
-        <p>
-          End users sign in to the FEEIT mobile app using email and password authentication. Separately, automated database backup
-          workflows operated for FEEIT infrastructure may connect to an administrator-authorized Google account using the
-          Google Drive API (limited strictly to the <code>https://www.googleapis.com/auth/drive.file</code> scope) to store
-          client-side <strong>AES-256 encrypted</strong> backup archives inside a dedicated backup folder.
-        </p>
-        <p>
-          FEEIT's Google Drive integration accesses only the backup folder and encrypted files created by that backup workflow,
-          never reads unrelated files in Google Drive, never uploads unencrypted database dumps, and adheres to the Google API
-          Services User Data Policy (including Limited Use requirements). Data obtained via Google APIs is never sold, used for
-          advertising, or used to train generalized AI/ML models.
-        </p>
+      <h2>4. Third-Party Services and Infrastructure</h2>
+      <ul>
+        <li><strong>Supabase:</strong> Used for authentication, isolated PostgreSQL storage, and account management APIs.</li>
+        <li><strong>WhatsApp (User-Initiated):</strong> When an administrator taps a fee reminder or receipt sharing button, FEEIT opens WhatsApp or WhatsApp Business on the device with prefilled text for manual review before sending.</li>
+        <li><strong>Google Drive (Operational Encrypted Backups):</strong> FEEIT uses the Google Drive API solely with the limited <code>drive.file</code> scope to store encrypted database backups managed by the FEEIT administrator. Unencrypted backups are never uploaded, and FEEIT does not access end-user Google Drive files or sell personal data.</li>
+      </ul>
 
-        <h2>5. Data Retention &amp; Account Deletion</h2>
-        <p>
-          Academy records remain stored while the account is active so owners can review payment history and attendance.
-          An authenticated academy owner can permanently delete their account and associated academy data directly inside
-          the FEEIT application (Account Settings &rarr; Delete Account after password re-authentication), or contact
-          <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a> for assistance.
-        </p>
+      <h2>5. Security and Backups</h2>
+      <p>
+        Database backups are encrypted using AES-256 before offsite storage and verified using SHA-256 checksums and automated restore verification. Credentials, service keys, and encryption passphrases are never embedded in public websites or client source repositories.
+      </p>
 
-        <h2>6. Children &amp; Student Information</h2>
-        <p>
-          Student details stored in FEEIT are entered and managed exclusively by authorized adult academy owners or coaches
-          for attendance and fee administration. FEEIT does not allow direct student public sign-ups.
-        </p>
+      <h2>6. Data Retention and Account Deletion</h2>
+      <p>
+        Academy records remain active while the administrator maintains an account. Administrators can permanently delete their academy account and associated data directly from the Edit Profile &amp; Academy screen in the FEEIT app, or by contacting <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
+      </p>
 
-        <h2>7. Contact</h2>
-        <p>
-          Questions or privacy requests regarding FEEIT may be sent to
-          <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
-        </p>
-      </article>
-    </div>
+      <h2>7. Contact</h2>
+      <p>
+        For privacy questions, support, or data deletion requests, email <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
+      </p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>FEEIT &mdash; Smart Fee Management Platform</span>
+      <div class="footer-brand">
+        <img src="assets/feeit-icon.svg" alt="FEEIT" width="28" height="28">
+        <span>FEEIT Academy Management &middot; Support: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></span>
+      </div>
       <div class="footer-links">
         <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
-        <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>
       </div>
     </div>
   </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer" aria-label="Chat with FEEIT on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.51 2 2.02 6.49 2.02 12.01c0 1.98.58 3.91 1.67 5.56L2 22l4.57-1.64a9.97 9.97 0 0 0 5.46 1.61h.01c5.52 0 10-4.49 10-10.01C22.04 6.49 17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.68-.62-2.95-1.27-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+    </svg>
+    <span class="fab-label">WhatsApp Us</span>
+  </a>
+
+  <script src="app.js" defer></script>
 </body>
 </html>

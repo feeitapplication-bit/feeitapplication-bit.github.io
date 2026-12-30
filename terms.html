@@ -1,100 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Terms of Service — FEEIT</title>
-  <meta name="description" content="Terms of Service governing use of the FEEIT academy fee and attendance management application.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEEIT — Terms of Service</title>
+  <meta name="description" content="Terms of Service for using the FEEIT fee and member management application.">
+  <link rel="icon" type="image/svg+xml" href="assets/feeit-icon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">FEE<span class="brand-accent">IT</span></a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="index.html" aria-label="FEEIT Home">
+        <img class="brand-icon" src="assets/feeit-icon.svg" alt="" width="38" height="38">
+        <img class="brand-wordmark" src="assets/feeit-wordmark.svg" alt="FEEIT" width="84" height="30">
+      </a>
+
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a class="active" href="terms.html">Terms of Service</a>
-        <a href="mailto:feeitapplication@gmail.com">Contact</a>
+        <a href="terms.html" aria-current="page">Terms</a>
       </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="legal-doc">
-    <div class="container">
-      <article class="legal-card">
-        <h1>Terms of Service</h1>
-        <p class="legal-meta">Effective Date: December 30, 2026 &middot; Contact: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></p>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#features">Features</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a class="mobile-wa" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">Try FEEIT via WhatsApp</a>
+  </nav>
 
-        <p>
-          By creating an account or using the <strong>FEEIT</strong> application, you agree to these Terms of Service.
-          If you do not agree, do not access or use FEEIT.
-        </p>
+  <main class="container">
+    <section class="legal-hero">
+      <h1>Terms of Service</h1>
+      <p class="meta">Effective date: December 29, 2026 &middot; Contact: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></p>
+    </section>
 
-        <h2>1. Eligibility &amp; Account Responsibility</h2>
-        <ul>
-          <li>FEEIT is intended for adult academy owners, coaches, and authorized administrators managing training batches and fees.</li>
-          <li>You are responsible for providing accurate registration details and keeping your login password confidential.</li>
-        </ul>
+    <section class="legal-card">
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By accessing or using the FEEIT application or related services, you agree to these Terms of Service. If you do not agree, please discontinue use of the application.
+      </p>
 
-        <h2>2. Activation &amp; Monthly Subscription Access</h2>
-        <ul>
-          <li>New academy accounts require valid activation and an active monthly subscription verified online before accessing management features.</li>
-          <li>An active internet connection is required so FEEIT can verify account status, subscription validity, and sync records securely.</li>
-          <li>Access may be restricted when a subscription expires or an account is suspended until renewed or reinstated.</li>
-        </ul>
+      <h2>2. Intended Use and Eligibility</h2>
+      <p>
+        FEEIT is intended for academy owners, coaches, and organization administrators to track groups, member records, attendance, and fee payment status. Account holders must be adults authorized to manage records for their academy or organization.
+      </p>
 
-        <h2>3. Academy Data &amp; Payment Records</h2>
-        <ul>
-          <li>You retain responsibility for the accuracy and lawful collection of student, parent, attendance, and payment records entered under your account.</li>
-          <li>FEEIT records financial transactions using an append-only ledger (corrections use recorded payment reversals rather than silent deletion) to help maintain accurate audit trails.</li>
-          <li>You are responsible for verifying fee amounts and recipient details before initiating reminders or receipts via external messaging apps such as WhatsApp.</li>
-        </ul>
+      <h2>3. Account Responsibility and Accuracy</h2>
+      <ul>
+        <li>Administrators are responsible for safeguarding account credentials and maintaining accurate group, member, attendance, and payment entries.</li>
+        <li>FEEIT records financial transactions using append-only accounting and explicit reversals to help preserve audit accuracy.</li>
+        <li>Reminder and receipt sharing via WhatsApp requires manual review and confirmation by the administrator before sending.</li>
+      </ul>
 
-        <h2>4. Acceptable Use</h2>
-        <p>You agree not to:</p>
-        <ul>
-          <li>Attempt to access data belonging to any other academy, bypass Row-Level Security, or circumvent activation/subscription checks.</li>
-          <li>Reverse-engineer, disrupt, overload, or misuse FEEIT services or APIs.</li>
-        </ul>
+      <h2>4. Access, Activation, and Service Availability</h2>
+      <p>
+        FEEIT requires active internet connectivity for account verification, subscription validation, and synchronized updates. Access may be restricted during pending activation, expired subscriptions, or suspected abuse.
+      </p>
 
-        <h2>5. Account Termination &amp; Deletion</h2>
-        <p>
-          You may permanently delete your account and associated academy data at any time through the in-app Account Deletion flow.
-          FEEIT may suspend or terminate accounts that violate these Terms or engage in abusive activity.
-        </p>
+      <h2>5. Account Termination</h2>
+      <p>
+        Administrators may delete their account at any time inside the application or by writing to <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>. Deleting an account permanently removes the academy's groups, members, fee records, receipts, attendance, and reminder logs.
+      </p>
 
-        <h2>6. Service Availability &amp; Disclaimer</h2>
-        <p>
-          FEEIT is provided on an "as is" and "as available" basis without warranties of uninterrupted availability.
-          While reasonable technical safeguards and encrypted backups are maintained, FEEIT is not liable for indirect losses,
-          network outages, or errors in user-entered payment or student records to the fullest extent permitted by applicable law.
-        </p>
+      <h2>6. Disclaimer</h2>
+      <p>
+        FEEIT is provided on an as-available basis to support academy administration. Administrators remain solely responsible for their own tax, accounting, regulatory compliance, and parent or member communications.
+      </p>
 
-        <h2>7. Updates to These Terms</h2>
-        <p>
-          These Terms may be updated from time to time as FEEIT evolves. Continued use after updates take effect constitutes
-          acceptance of the revised Terms.
-        </p>
-
-        <h2>8. Contact</h2>
-        <p>
-          For questions regarding these Terms, contact
-          <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
-        </p>
-      </article>
-    </div>
+      <h2>7. Contact</h2>
+      <p>
+        For support or questions about these Terms of Service, contact <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
+      </p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>FEEIT &mdash; Smart Fee Management Platform</span>
+      <div class="footer-brand">
+        <img src="assets/feeit-icon.svg" alt="FEEIT" width="28" height="28">
+        <span>FEEIT Academy Management &middot; Support: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></span>
+      </div>
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>
+        <a href="terms.html">Terms of Service</a>
       </div>
     </div>
   </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer" aria-label="Chat with FEEIT on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.51 2 2.02 6.49 2.02 12.01c0 1.98.58 3.91 1.67 5.56L2 22l4.57-1.64a9.97 9.97 0 0 0 5.46 1.61h.01c5.52 0 10-4.49 10-10.01C22.04 6.49 17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.68-.62-2.95-1.27-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+    </svg>
+    <span class="fab-label">WhatsApp Us</span>
+  </a>
+
+  <script src="app.js" defer></script>
 </body>
 </html>

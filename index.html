@@ -1,74 +1,800 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FEEIT — Smart Fee Management Platform</title>
-  <meta name="description" content="FEEIT helps sports and multi-activity academy owners manage batches, members, attendance, monthly fees, and digital receipts.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEEIT — Sports Academy Fee, Attendance &amp; Member Management</title>
+  <meta name="description" content="FEEIT helps sports academy owners manage coaching batches, month-wise member status, daily attendance, monthly fee collection, numbered receipts, and WhatsApp fee reminders in one Android application.">
+  <link rel="icon" type="image/svg+xml" href="assets/feeit-icon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">FEE<span class="brand-accent">IT</span></a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="index.html" aria-label="FEEIT Home">
+        <img class="brand-icon" src="assets/feeit-icon.svg" alt="" width="38" height="38">
+        <img class="brand-wordmark" src="assets/feeit-wordmark.svg" alt="FEEIT" width="84" height="30">
+      </a>
+
       <nav class="nav" aria-label="Main navigation">
-        <a class="active" href="index.html">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="mailto:feeitapplication@gmail.com">Contact</a>
+        <a href="#what-is-feeit">Overview</a>
+        <a href="#app-tour">App Tour</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
       </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">
+          <span>Enquire on WhatsApp</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#what-is-feeit">What is FEEIT?</a>
+    <a href="#app-tour">Interactive App Tour</a>
+    <a href="#features">All Features</a>
+    <a href="#modules">Modules &amp; Screens</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a class="mobile-wa" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">Try FEEIT via WhatsApp</a>
+  </nav>
+
   <main>
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Smart Fee Management Platform</span>
-        <h1>Manage Academy Batches, Attendance &amp; Fees in One Place</h1>
-        <p class="lead">
-          FEEIT is built for sports coaches and multi-activity academy owners to organize groups,
-          track daily attendance, collect monthly fees, and share verified payment receipts cleanly.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="mailto:feeitapplication@gmail.com">Contact Support</a>
-          <a class="btn" href="privacy.html">Privacy Policy</a>
-          <a class="btn" href="terms.html">Terms of Service</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">Core Capabilities</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Groups &amp; Member Directory</h3>
-            <p>Create training batches, enroll students with joining dates and fee schedules, and manage active or inactive member status cleanly.</p>
-          </article>
-          <article class="card">
-            <h3>Daily Attendance Tracking</h3>
-            <p>Mark present, late, and absent attendance across batches with fast monthly summaries and historical date lookup.</p>
-          </article>
-          <article class="card">
-            <h3>Fee Ledger &amp; Digital Receipts</h3>
-            <p>Track paid, partial, and pending monthly fees with an immutable payment ledger, controlled reversals, and unique numbered receipts.</p>
-          </article>
-          <article class="card">
-            <h3>Isolated Cloud Security</h3>
-            <p>Each academy is isolated in its own tenant scope with authenticated access control, encrypted transport, and permanent account deletion support.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="card">
-          <h3>Official Support &amp; Inquiries</h3>
-          <p>
-            For academy onboarding, subscription questions, privacy requests, or technical support, contact
-            <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
+    <!-- 1. Hero Section -->
+    <section class="hero-showcase">
+      <div class="hero-grid-floor" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Sports Academy Management App
+          </div>
+          <h1>Manage Batches, Attendance &amp; <span class="text-emerald">Monthly Fees</span> Without Chaos.</h1>
+          <p class="lead">
+            FEEIT gives academy owners and coaches a fast, mobile-first command center for groups, month-wise active/inactive student tracking, daily roll calls, partial or full fee collections, official numbered receipts, and WhatsApp fee reminders.
           </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.51 2 2.02 6.49 2.02 12.01c0 1.98.58 3.91 1.67 5.56L2 22l4.57-1.64a9.97 9.97 0 0 0 5.46 1.61h.01c5.52 0 10-4.49 10-10.01C22.04 6.49 17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.68-.62-2.95-1.27-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+              </svg>
+              <span>Try FEEIT on WhatsApp</span>
+            </a>
+            <a class="btn-secondary" href="#app-tour">Explore App Preview</a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <div class="hero-fact-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"></rect><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <div>
+                <strong>Month-Wise Status</strong>
+                <span>Pause break months without wiping prior paid records.</span>
+              </div>
+            </div>
+            <div class="hero-fact">
+              <div class="hero-fact-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              </div>
+              <div>
+                <strong>Official Numbered Receipts</strong>
+                <span>Append-only ledger with reversal protection &amp; UPI modes.</span>
+              </div>
+            </div>
+            <div class="hero-fact">
+              <div class="hero-fact-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <div>
+                <strong>Daily Attendance &amp; Trends</strong>
+                <span>P / A / L tracking plus 6-month group collection insights.</span>
+              </div>
+            </div>
+            <div class="hero-fact">
+              <div class="hero-fact-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <div>
+                <strong>Academy-Isolated Cloud Data</strong>
+                <span>Row-level tenant isolation and daily AES-256 encrypted backups.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage-wrap">
+          <div id="hero-stage" class="hero-stage">
+            <div class="hero-aura" aria-hidden="true"></div>
+
+            <div class="hero-float-card hero-float-top" aria-hidden="true">
+              <div class="float-badge">&#9679; Month-Wise Timeline</div>
+              <div class="float-title">Pause without losing history</div>
+              <div class="float-sub">Exam breaks charge &#8377;0 while past receipts remain intact.</div>
+              <div class="float-pills">
+                <span class="pill-tag pill-active">Oct Active</span>
+                <span class="pill-tag pill-inactive">Nov Off</span>
+                <span class="pill-tag pill-active">Dec Active</span>
+              </div>
+            </div>
+
+            <div id="hero-phone" class="phone-device" role="region" aria-label="Illustrative FEEIT Home Dashboard UI mockup">
+              <div class="phone-bezel">
+                <div class="phone-screen">
+                  <div class="phone-status">
+                    <span>9:41</span>
+                    <span class="phone-camera" aria-hidden="true"></span>
+                    <span>5G &bull; 98%</span>
+                  </div>
+                  <div class="phone-body">
+                    <div class="app-topbar">
+                      <div class="app-hamburger" aria-hidden="true"><span></span><span></span><span></span></div>
+                      <div class="app-academy-title">
+                        <strong>Apex Sports Academy</strong>
+                        <span>Cricket, Football &amp; Swimming</span>
+                      </div>
+                    </div>
+
+                    <div class="app-card">
+                      <div class="app-overview-head">
+                        <strong>Overview</strong>
+                        <span class="app-month-pill">Dec 2026 &#9662;</span>
+                      </div>
+                      <div class="app-overview-row">
+                        <div class="app-stat-tile">
+                          <div class="stat-icon" style="color:var(--app-accent)">&#9673;</div>
+                          <div class="stat-val">&#8377;71,000</div>
+                          <div class="stat-lbl">Fees Collected</div>
+                        </div>
+                        <div class="app-stat-tile">
+                          <div class="stat-icon" style="color:var(--app-amber)">&#9203;</div>
+                          <div class="stat-val">&#8377;28,800</div>
+                          <div class="stat-lbl">Fees Due</div>
+                        </div>
+                        <div class="app-ring-wrap">
+                          <svg viewBox="0 0 64 64">
+                            <circle cx="32" cy="32" r="25" fill="none" stroke="var(--app-track)" stroke-width="7"></circle>
+                            <circle cx="32" cy="32" r="25" fill="none" stroke="var(--app-accent)" stroke-width="7" stroke-linecap="round" stroke-dasharray="111.5 157"></circle>
+                          </svg>
+                          <span class="app-ring-pct">71%</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="app-sec-head">
+                      <span>Groups &amp; Members</span>
+                      <span style="color:var(--app-accent)">&#8250;</span>
+                    </div>
+                    <div class="app-card app-two-col">
+                      <div><strong>3</strong><span>Groups</span></div>
+                      <div class="divider"></div>
+                      <div><strong>80</strong><span>Members</span></div>
+                    </div>
+
+                    <div class="app-sec-head">
+                      <span>Groups</span>
+                      <span style="font-size:10px;color:var(--app-accent)">View All</span>
+                    </div>
+                    <div class="app-group-grid">
+                      <div class="app-group-tile"><div class="app-avatar-circle" style="background:#006B4A">FC</div><span class="app-group-name">Football</span></div>
+                      <div class="app-group-tile"><div class="app-avatar-circle" style="background:#3E5563">CR</div><span class="app-group-name">Cricket</span></div>
+                      <div class="app-group-tile"><div class="app-avatar-circle" style="background:#534E6B">SW</div><span class="app-group-name">Swimming</span></div>
+                      <div class="app-group-tile"><div class="app-avatar-circle app-avatar-add">+</div><span class="app-group-name">Add New</span></div>
+                    </div>
+                  </div>
+                  <div class="app-bottom-nav">
+                    <div class="app-nav-tab is-active"><span>&#8962;</span><span>Home</span></div>
+                    <div class="app-nav-tab"><span>&#9737;</span><span>Groups</span></div>
+                    <div class="app-nav-tab"><span>&#9635;</span><span>Payments</span></div>
+                  </div>
+                  <div class="phone-gesture-bar"><span class="phone-gesture-pill"></span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-bottom" aria-hidden="true">
+              <div class="float-badge">&#10003; Official Receipt &amp; WhatsApp</div>
+              <div class="float-title">#FP-202612-0042</div>
+              <div class="float-sub">Issued on every confirmed fee entry with 1-tap WhatsApp sharing.</div>
+            </div>
+          </div>
+          <p class="mockup-disclaimer">Illustrative UI mockup modeled directly on the FEEIT Android application theme and layout.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. What is FEEIT? -->
+    <section id="what-is-feeit" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What Is FEEIT?</div>
+          <h2>Purpose-built operations software for coaching &amp; sports academies.</h2>
+          <p class="lead">
+            Designed around how Indian sports academies actually operate on the ground—multi-batch rosters, monthly fee cycles, flexible active/inactive breaks, daily attendance, and WhatsApp communication with parents.
+          </p>
+        </div>
+
+        <div class="what-grid">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Batch &amp; Member Hub</h3>
+            <p>Manage Football, Cricket, Swimming, or any coaching batch with custom monthly fees, guardian contacts, joining dates, and category tags.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>Month-Accurate Billing</h3>
+            <p>Fee totals honor joining dates, month-wise Active/Inactive checkpoints, and group lifecycle changes without altering historical months.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+            </div>
+            <h3>Auditable Financial Ledger</h3>
+            <p>Record Cash, UPI, Bank Transfer, or Other payments with duplicate-submission protection, numbered receipts, and explicit reversal logs.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3>WhatsApp Native Workflow</h3>
+            <p>Open prefilled single-month or consolidated unpaid reminders and official receipts inside WhatsApp or WhatsApp Business—always reviewed before sending.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive App Experience Showcase -->
+    <section id="app-tour" class="section tour-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Interactive App Tour</div>
+          <h2>Explore every FEEIT screen in Dark &amp; Light Mode.</h2>
+          <p class="lead">
+            Select any module below to inspect how FEEIT presents your academy data inside a clean, distraction-free interface.
+          </p>
+        </div>
+
+        <div class="tour-controls">
+          <div class="tour-tabs" role="tablist" aria-label="FEEIT screen previews">
+            <button class="tour-tab is-active" type="button" role="tab" aria-selected="true" data-screen="home">Home Overview</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="groups">Groups</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="details">Group Roster</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="status">Month Status</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="attendance">Attendance</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="payments">Payments</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="receipt">Receipts</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="whatsapp">WhatsApp</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="insights">Insights</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-screen="drawer">Drawer &amp; Sync</button>
+          </div>
+
+          <button id="tour-theme-toggle" class="theme-switch-btn" type="button" aria-pressed="false">
+            <span class="dot" aria-hidden="true"></span>
+            <span id="tour-theme-label">Dark Mode Preview</span>
+          </button>
+        </div>
+
+        <div class="tour-stage">
+          <div class="tour-phone-col">
+            <div class="phone-device phone-flat" role="region" aria-label="Interactive FEEIT screen mockup">
+              <div class="phone-bezel">
+                <div id="tour-phone-screen" class="phone-screen">
+                  <div class="phone-status">
+                    <span>9:41</span>
+                    <span class="phone-camera" aria-hidden="true"></span>
+                    <span>5G &bull; 98%</span>
+                  </div>
+                  <div id="tour-phone-body" class="phone-body"></div>
+                  <div id="tour-bottom-nav" class="app-bottom-nav">
+                    <div class="app-nav-tab is-active"><span>&#8962;</span><span>Home</span></div>
+                    <div class="app-nav-tab"><span>&#9737;</span><span>Groups</span></div>
+                    <div class="app-nav-tab"><span>&#9635;</span><span>Payments</span></div>
+                  </div>
+                  <div class="phone-gesture-bar"><span class="phone-gesture-pill"></span></div>
+                </div>
+              </div>
+            </div>
+            <p class="mockup-disclaimer">Illustrative interactive mockup displaying fictional sample data (`Apex Sports Academy`).</p>
+          </div>
+
+          <div class="tour-details-col">
+            <span id="tour-module" class="tour-module-tag">Home Dashboard</span>
+            <h3 id="tour-title">Live monthly fee collection &amp; batch pulse at a glance</h3>
+            <p id="tour-summary" class="tour-summary"></p>
+
+            <div class="tour-annotations">
+              <div class="annotation-box">
+                <strong id="tour-ann1-title">Interactive Month &amp; Year Picker</strong>
+                <p id="tour-ann1-body"></p>
+              </div>
+              <div class="annotation-box">
+                <strong id="tour-ann2-title">4-Column Quick Batch Grid</strong>
+                <p id="tour-ann2-body"></p>
+              </div>
+            </div>
+
+            <div id="tour-value" class="tour-value-note"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Complete Feature Showcase -->
+    <section id="features" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Implemented Capabilities</div>
+          <h2>Every workflow verified in the FEEIT application.</h2>
+          <p class="lead">
+            From academy registration and code-verified onboarding to collection analytics and encrypted cloud backups, every module below is built and active in the application.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Academy Onboarding, Activation &amp; Subscription Gates</h3>
+              <p>Register your academy profile, category, WhatsApp number, GPay number, and UPI ID once, protected by single-use activation verification and server-side subscription checks.</p>
+              <p class="feature-value">Prevents unauthorized access and keeps private academy student records gated during offline sessions or expired renewals.</p>
+              <div class="feature-tags">
+                <span>Auth &amp; Recovery</span>
+                <span>Single-Admin RPC</span>
+                <span>No-Internet Gate</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Sign In</span><span style="color:var(--accent)">FEEIT</span></div>
+                  <div class="app-field">owner@academy.in</div>
+                  <div class="app-field">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+                  <div class="app-cta-btn">Sign In &amp; Open Academy</div>
+                  <span style="font-size:9px;color:var(--muted);text-align:center">Activation Code + Server Clock Check</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Batch &amp; Group Lifecycle Continuity</h3>
+              <p>Create unlimited batches with custom default fees, categories, and color initials. Filter All, Active, or Inactive groups and search across batches in real time.</p>
+              <p class="feature-value">Deactivating an old batch stops future fee generation while keeping past monthly collections completely accurate.</p>
+              <div class="feature-tags">
+                <span>Create / Edit Batch</span>
+                <span>Active Filter</span>
+                <span>Preserve History</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>All Groups</span><span style="color:var(--accent)">+ New</span></div>
+                  <div class="app-list-item" style="padding:7px 8px"><strong>Football (FC)</strong><span class="app-chip chip-paid">34</span></div>
+                  <div class="app-list-item" style="padding:7px 8px"><strong>Cricket (CR)</strong><span class="app-chip chip-paid">30</span></div>
+                  <div class="app-list-item" style="padding:7px 8px"><strong>Swimming (SW)</strong><span class="app-chip chip-paid">22</span></div>
+                  <span style="font-size:9px;color:var(--muted)">Historical paid months stay intact</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Month-Wise Active / Inactive Member Status</h3>
+              <p>Set any member Active or Inactive starting from a chosen effective month. Inactive states propagate forward with &#8377;0 charges until reactivated in a later month.</p>
+              <p class="feature-value">Built-in retroactive payment conflict detection warns coaches before marking an already-paid month inactive.</p>
+              <div class="feature-tags">
+                <span>Forward Propagation</span>
+                <span>Retroactive Safe</span>
+                <span>Conflict Review</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Month Timeline</span><span style="color:var(--amber)">Review</span></div>
+                  <div class="app-month-grid">
+                    <div class="app-month-cell is-on"><strong>Oct</strong><span>On</span></div>
+                    <div class="app-month-cell is-off"><strong>Nov</strong><span>Off</span></div>
+                    <div class="app-month-cell is-on"><strong>Dec</strong><span>On</span></div>
+                  </div>
+                  <div class="app-card" style="padding:7px;font-size:9px;color:var(--muted)">Inactive months generate &#8377;0 dues and preserve paid receipts.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Daily Attendance &amp; 12-Month Archive Summaries</h3>
+              <p>Record Present, Absent, or Late status per student on any selected date. Recent attendance loads immediately while records older than 12 months archive cleanly into monthly totals.</p>
+              <p class="feature-value">Helps coaches monitor discipline and explain attendance patterns without bloated app startup times.</p>
+              <div class="feature-tags">
+                <span>P / A / L Toggles</span>
+                <span>Date Picker</span>
+                <span>Archived Summaries</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Attendance</span><span style="color:var(--accent)">20 Dec</span></div>
+                  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center">
+                    <div class="app-stat-tile" style="padding:6px"><strong>28</strong><div class="stat-lbl">P</div></div>
+                    <div class="app-stat-tile" style="padding:6px"><strong>2</strong><div class="stat-lbl">A</div></div>
+                    <div class="app-stat-tile" style="padding:6px"><strong>1</strong><div class="stat-lbl">L</div></div>
+                  </div>
+                  <div class="app-list-item" style="padding:6px 8px"><span>Arjun K</span><span class="pal-dot p">P</span></div>
+                  <div class="app-list-item" style="padding:6px 8px"><span>Rohit S</span><span class="pal-dot l">L</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 5 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Quick Collect, Partial Payments &amp; Overpayment Protection</h3>
+              <p>Collect full monthly fees or custom partial installments across Cash, UPI, Bank Transfer, or Other modes. Server-side validation blocks overpayment and duplicate double-taps.</p>
+              <p class="feature-value">Gives academy owners exact control over pending balances while preventing accidental duplicate ledger entries.</p>
+              <div class="feature-tags">
+                <span>Quick Collect Modal</span>
+                <span>Partial Balances</span>
+                <span>Idempotency Guard</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Quick Collect</span><span style="color:var(--amber)">Due &#8377;1,000</span></div>
+                  <div class="app-field">Amount: <strong>&#8377;1,000</strong></div>
+                  <div class="app-action-row">
+                    <div class="app-mini-btn">Cash</div>
+                    <div class="app-mini-btn accent">UPI</div>
+                    <div class="app-mini-btn">Bank</div>
+                  </div>
+                  <div class="app-cta-btn">Confirm Payment</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 6 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Official Numbered Receipts &amp; Append-Only Reversals</h3>
+              <p>Every confirmed fee generates a unique receipt number with academy details, fee month, payment date, invoice date, remaining balance, and delivery status. Corrections create timestamped reversals.</p>
+              <p class="feature-value">Maintains complete financial audit integrity—nothing is ever silently overwritten or lost.</p>
+              <div class="feature-tags">
+                <span>Sequential Receipt #</span>
+                <span>Timestamped Reversals</span>
+                <span>Share Receipt</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Receipt</span><span style="color:var(--accent)">#FP-0042</span></div>
+                  <div class="app-receipt-row"><span>Member</span><strong>Arjun K</strong></div>
+                  <div class="app-receipt-row"><span>Paid</span><strong style="color:var(--accent)">&#8377;1,000</strong></div>
+                  <div class="app-receipt-row"><span>Mode</span><strong>UPI</strong></div>
+                  <div class="app-cta-btn">Share via WhatsApp</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 7 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>Smart WhatsApp &amp; WhatsApp Business Fee Reminders</h3>
+              <p>Choose between the currently viewed month or a consolidated multi-month unpaid breakdown. FEEIT formats phone numbers automatically, adds your academy UPI/GPay info, and opens WhatsApp.</p>
+              <p class="feature-value">Never sends messages behind your back—the owner reviews and sends each message directly inside WhatsApp.</p>
+              <div class="feature-tags">
+                <span>Selected / Consolidated</span>
+                <span>WA Business Chooser</span>
+                <span>Reminder Log</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>Fee Reminder</span><span style="color:var(--accent)">WhatsApp</span></div>
+                  <div class="app-action-row" style="grid-template-columns:1fr 1fr">
+                    <div class="app-mini-btn">1 Month</div>
+                    <div class="app-mini-btn accent">Consolidated</div>
+                  </div>
+                  <div class="app-field" style="font-size:9px">Pending Nov + Dec: &#8377;2,000 &bull; UPI attached</div>
+                  <div class="app-cta-btn">Open WhatsApp</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 8 -->
+          <article class="feature-showcase-card">
+            <div class="feature-copy">
+              <h3>6-Month Insights, Offline Sync Recovery &amp; Account Ownership</h3>
+              <p>Review 6-month group collection trends, toggle Dark or Light UI themes, retry or roll back offline cloud mutations safely, and exercise password-verified permanent account deletion.</p>
+              <p class="feature-value">Built for unreliable field networks while giving owners total visibility and ownership of their records.</p>
+              <div class="feature-tags">
+                <span>6-Month Trend</span>
+                <span>Retry / Rollback Bar</span>
+                <span>Delete Account</span>
+              </div>
+            </div>
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-phone-frame">
+                <div class="mini-phone-screen">
+                  <div class="mini-screen-title"><span>6-Mo Trend</span><span style="color:var(--accent)">76%</span></div>
+                  <div class="app-bar-row"><span>Oct</span><div class="app-progress-bar" style="margin:0"><div class="app-progress-fill" style="width:91%"></div></div><span>91%</span></div>
+                  <div class="app-bar-row"><span>Nov</span><div class="app-progress-bar" style="margin:0"><div class="app-progress-fill" style="width:85%"></div></div><span>85%</span></div>
+                  <div class="app-bar-row"><span>Dec</span><div class="app-progress-bar" style="margin:0"><div class="app-progress-fill" style="width:76%"></div></div><span>76%</span></div>
+                  <span style="font-size:9px;color:var(--muted)">Dark / Light theme &amp; sync recovery</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Complete Modules Directory -->
+    <section id="modules" class="section section-tight reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Complete Screen Inventory</div>
+          <h2>Every module &amp; safeguard inside FEEIT.</h2>
+        </div>
+
+        <div class="modules-grid">
+          <div class="module-item">
+            <strong>1. Branded Splash &amp; Safe Lifecycle Resume</strong>
+            <p>Smooth launch transition and Android background-to-foreground resume recovery with timeout protection—preventing infinite loaders or black screens.</p>
+          </div>
+          <div class="module-item">
+            <strong>2. Auth, Recovery &amp; Owner Onboarding</strong>
+            <p>Email login, deep-link password recovery, academy setup, country-coded phone inputs, activity categories, and UPI/GPay configuration.</p>
+          </div>
+          <div class="module-item">
+            <strong>3. Activation &amp; Server Subscription Gate</strong>
+            <p>Single-use academy code verification and UTC server-clock subscription validity with WhatsApp support templates.</p>
+          </div>
+          <div class="module-item">
+            <strong>4. Home Dashboard Overview</strong>
+            <p>Month/Year picker, Collected vs Due tiles formatted in INR, circular percentage ring, member counter, and 4-column group shortcuts.</p>
+          </div>
+          <div class="module-item">
+            <strong>5. Groups, Roster &amp; Member Editor</strong>
+            <p>Add/edit batches and student profiles with DOB, joining date, primary &amp; guardian phones, custom monthly fees, and notes.</p>
+          </div>
+          <div class="module-item">
+            <strong>6. Month-Wise Status &amp; Conflict Guard</strong>
+            <p>Per-month Active/Inactive periods with forward propagation and explicit review if retroactively overlapping paid months.</p>
+          </div>
+          <div class="module-item">
+            <strong>7. Attendance Tracker &amp; Archive</strong>
+            <p>Per-date Present/Absent/Late toggles, group monthly attendance breakdown, lazy month loading, and 12+ month archived summaries.</p>
+          </div>
+          <div class="module-item">
+            <strong>8. Payments, Receipts &amp; Reversals</strong>
+            <p>Quick Collect, multi-mode payments, sequential receipt generation, delivery status tracking, and append-only reversal records.</p>
+          </div>
+          <div class="module-item">
+            <strong>9. Insights, Theme, Sync Bar &amp; Account Deletion</strong>
+            <p>6-month collection trends, Dark/Light drawer toggle, Retry/Rollback sync recovery, Help FAQ, Feedback form, and full account erasure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How FEEIT Works -->
+    <section id="how-it-works" class="section reveal">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="eyebrow">How FEEIT Works</div>
+          <h2>From academy setup to organized fee recovery in 5 steps.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3>Register &amp; Activate</h3>
+            <p>Create your owner account with academy details &amp; UPI info, then activate using your FEEIT support activation code.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3>Create Batches</h3>
+            <p>Add Football, Cricket, Swimming, or custom squads with each batch's default monthly fee and category.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3>Enroll &amp; Set Status</h3>
+            <p>Add students with joining dates and guardian contacts. Pause or reactivate any month cleanly when students take breaks.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">04</div>
+            <h3>Mark Attendance</h3>
+            <p>Take daily Present, Absent, and Late roll calls right on the ground with instant monthly attendance totals.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">05</div>
+            <h3>Collect &amp; Remind</h3>
+            <p>Record Cash/UPI payments, issue numbered receipts, and send single or consolidated fee reminders via WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Practical Benefits & Security -->
+    <section id="benefits" class="section section-tight reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Why Academy Owners Choose FEEIT</div>
+          <h2>Built for daily coaching accuracy and long-term trust.</h2>
+        </div>
+
+        <div class="benefits-layout">
+          <article class="benefit-card">
+            <h3>Zero Break-Month Disputes</h3>
+            <p>Month-wise Active/Inactive checkpoints ensure members on exam or medical breaks are not billed for inactive months, while earlier paid months remain untouched.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>No Silent Ledger Edits</h3>
+            <p>FEEIT preserves an append-only financial history: incorrect entries are handled via explicit reversals with timestamps, keeping every receipt accountable.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Strict Multi-Tenant Isolation</h3>
+            <p>Every academy's groups, students, attendance, payments, receipts, and reminders are isolated in Supabase PostgreSQL using strict Row-Level Security (RLS).</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Encrypted Cloud Backups</h3>
+            <p>Disaster-recovery infrastructure creates daily AES-256 encrypted backups verified with SHA-256 checksums and automated PostgreSQL 17 restore drills.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Works Around Field Reception</h3>
+            <p>Non-blocking cloud sync alerts let you retry or roll back mutations safely, and offline read caching protects visibility while verifying connectivity.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Full Data &amp; Account Ownership</h3>
+            <p>Academy owners can update academy details anytime or permanently delete their account and all associated academy records with password verification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Frequently Asked Questions -->
+    <section id="faq" class="section reveal">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="eyebrow">FAQ</div>
+          <h2>Common questions from academy owners.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span>How do I get started and activate FEEIT for my academy?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Message the FEEIT team on WhatsApp using the enquiry button below. After onboarding assistance, you register your academy inside the app and redeem a one-time activation code issued by FEEIT support.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>What happens if a student takes a break for exams or injury?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Using Month-wise Member Status, mark the student Inactive from that break month onwards. Inactive months generate &#8377;0 charges while preserving all prior months' attendance, payments, and receipts. When they return, reactivate them from their return month.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Does FEEIT support partial fee payments and multiple payment modes?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. When collecting fees via Cash, UPI, Bank Transfer, or Other modes, you can record the full fee or a partial installment. FEEIT automatically calculates remaining pending balances and protects against duplicate submissions or overpayments.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Does FEEIT send WhatsApp messages automatically without my permission?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              No. FEEIT prepares the formatted fee reminder or official receipt message (with your academy UPI/GPay details) and opens WhatsApp or WhatsApp Business on your device so you can review and press Send yourself.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How can a mistake in a recorded payment be corrected?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              For financial accuracy, FEEIT does not silently delete paid entries. Coaches can trigger a safe reversal action, which preserves the original record with a reversal timestamp and restores the exact due balance.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Can we bring an existing academy's historical records into FEEIT?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. Contact us on WhatsApp to discuss structured historical data onboarding alongside starting fresh academy batches in FEEIT.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WhatsApp Contact Section -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <div class="eyebrow">Start With FEEIT</div>
+            <h2>Ready to organize your academy's fees &amp; attendance?</h2>
+            <p>
+              Chat directly with the FEEIT team on WhatsApp to see a walkthrough, discuss onboarding for your batches, and request activation access for your academy.
+            </p>
+            <a class="btn-primary" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.51 2 2.02 6.49 2.02 12.01c0 1.98.58 3.91 1.67 5.56L2 22l4.57-1.64a9.97 9.97 0 0 0 5.46 1.61h.01c5.52 0 10-4.49 10-10.01C22.04 6.49 17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.68-.62-2.95-1.27-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+              </svg>
+              <span>Message FEEIT on WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="cta-meta-card">
+            <div class="cta-meta-row">
+              <span>WhatsApp Support &amp; Enquiries</span>
+              <a href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer">+91 74490 11907</a>
+            </div>
+            <div class="cta-meta-row">
+              <span>Email Contact</span>
+              <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>
+            </div>
+            <div class="cta-meta-row">
+              <span>Policies &amp; Terms</span>
+              <div>
+                <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -76,13 +802,27 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>FEEIT &mdash; Smart Fee Management Platform</span>
+      <div class="footer-brand">
+        <img src="assets/feeit-icon.svg" alt="FEEIT" width="28" height="28">
+        <span>FEEIT Academy Management &middot; Support: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></span>
+      </div>
       <div class="footer-links">
+        <a href="#app-tour">App Tour</a>
+        <a href="#features">Features</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
-        <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>
       </div>
     </div>
   </footer>
+
+  <!-- Floating WhatsApp Enquiry Button -->
+  <a class="whatsapp-fab" href="https://wa.me/917449011907?text=Hello%20FEEIT%20Team%2C%0A%0AI%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20FEEIT%20Academy%20Management%20Application.%0A%0AI%20am%20interested%20in%20trying%20the%20application%20for%20my%20academy.%20Could%20you%20please%20share%20the%20details%20and%20guide%20me%20through%20the%20process%3F%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer" aria-label="Chat with FEEIT on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.51 2 2.02 6.49 2.02 12.01c0 1.98.58 3.91 1.67 5.56L2 22l4.57-1.64a9.97 9.97 0 0 0 5.46 1.61h.01c5.52 0 10-4.49 10-10.01C22.04 6.49 17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.68-.62-2.95-1.27-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+    </svg>
+    <span class="fab-label">WhatsApp Us</span>
+  </a>
+
+  <script src="app.js" defer></script>
 </body>
 </html>

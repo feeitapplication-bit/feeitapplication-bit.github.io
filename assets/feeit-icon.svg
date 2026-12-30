@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="FEEIT App Icon">
+  <rect width="108" height="108" rx="24" fill="#000000" />
+  <rect x="1.5" y="1.5" width="105" height="105" rx="22.5" fill="none" stroke="#2D2D2D" stroke-width="1.5" />
+  <path fill="#FFFFFF" d="M26,44.5 H29.6 V63.5 H26 Z M26,44.5 H36.2 V47.6 H26 Z M26,52.3 H35 V55.4 H26 Z" />
+  <path fill="#FFFFFF" d="M38,44.5 H41.6 V63.5 H38 Z M38,44.5 H48.8 V47.6 H38 Z M38,52.3 H47.4 V55.4 H38 Z M38,60.4 H48.8 V63.5 H38 Z" />
+  <path fill="#FFFFFF" d="M50.6,44.5 H54.2 V63.5 H50.6 Z M50.6,44.5 H61.4 V47.6 H50.6 Z M50.6,52.3 H60 V55.4 H50.6 Z M50.6,60.4 H61.4 V63.5 H50.6 Z" />
+  <path fill="#00B67A" d="M63.4,44.5 H67.1 V63.5 H63.4 Z" />
+  <path fill="#00B67A" d="M69,44.5 H82 V47.6 H69 Z M73.7,44.5 H77.3 V63.5 H73.7 Z" />
+</svg>
