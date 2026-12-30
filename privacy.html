@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — FEEIT</title>
+  <meta name="description" content="Privacy Policy describing how FEEIT handles academy owner accounts, student records, security, backups, and Google Drive API usage.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">FEE<span class="brand-accent">IT</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:feeitapplication@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-doc">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Effective Date: December 30, 2026 &middot; Contact: <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a></p>
+
+        <p>
+          This Privacy Policy explains how <strong>FEEIT</strong> collects, stores, uses, and protects information
+          when academy owners and administrators use the FEEIT mobile application and related backup infrastructure.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li>
+            <strong>Academy Owner &amp; Account Information:</strong> Name, academy name, academy category, email address,
+            WhatsApp/contact phone number, payment contact details (such as UPI ID and GPay number entered by the owner),
+            and authentication credentials managed through Supabase Auth. Passwords are never stored in plaintext.
+          </li>
+          <li>
+            <strong>Academy Operational Records Entered by Owners:</strong> Training batch/group details, student/member names,
+            phone numbers, optional guardian or joining details, daily attendance records, monthly fee records, payment amounts,
+            payment modes, generated receipt numbers, and reminder logs.
+          </li>
+          <li>
+            <strong>Support &amp; Activation Information:</strong> Activation status, subscription timestamps, and feedback or
+            support requests voluntarily submitted by the academy owner.
+          </li>
+        </ul>
+
+        <h2>2. How Information Is Used</h2>
+        <p>Data is used solely to provide and secure the FEEIT service:</p>
+        <ul>
+          <li>Authenticate academy owners and isolate each academy's records to its own authorized account.</li>
+          <li>Manage batches, student rosters, attendance, monthly fee calculations, and payment receipts.</li>
+          <li>Support administrator-initiated fee reminders or receipts shared through WhatsApp.</li>
+          <li>Verify academy activation, monthly subscription access, and maintain encrypted disaster-recovery backups.</li>
+        </ul>
+
+        <h2>3. Data Storage, Security &amp; Isolation</h2>
+        <ul>
+          <li>Cloud data is hosted on Supabase PostgreSQL with Row-Level Security (RLS) isolating each academy's records.</li>
+          <li>Network requests between the FEEIT app and backend services are encrypted in transit over HTTPS/TLS.</li>
+          <li>FEEIT does <strong>not</strong> sell personal data, show third-party advertisements, or share academy records with other academies.</li>
+        </ul>
+
+        <h2>4. Google Drive API Usage (Encrypted Administrative Backups)</h2>
+        <p>
+          End users sign in to the FEEIT mobile app using email and password authentication. Separately, automated database backup
+          workflows operated for FEEIT infrastructure may connect to an administrator-authorized Google account using the
+          Google Drive API (limited strictly to the <code>https://www.googleapis.com/auth/drive.file</code> scope) to store
+          client-side <strong>AES-256 encrypted</strong> backup archives inside a dedicated backup folder.
+        </p>
+        <p>
+          FEEIT's Google Drive integration accesses only the backup folder and encrypted files created by that backup workflow,
+          never reads unrelated files in Google Drive, never uploads unencrypted database dumps, and adheres to the Google API
+          Services User Data Policy (including Limited Use requirements). Data obtained via Google APIs is never sold, used for
+          advertising, or used to train generalized AI/ML models.
+        </p>
+
+        <h2>5. Data Retention &amp; Account Deletion</h2>
+        <p>
+          Academy records remain stored while the account is active so owners can review payment history and attendance.
+          An authenticated academy owner can permanently delete their account and associated academy data directly inside
+          the FEEIT application (Account Settings &rarr; Delete Account after password re-authentication), or contact
+          <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a> for assistance.
+        </p>
+
+        <h2>6. Children &amp; Student Information</h2>
+        <p>
+          Student details stored in FEEIT are entered and managed exclusively by authorized adult academy owners or coaches
+          for attendance and fee administration. FEEIT does not allow direct student public sign-ups.
+        </p>
+
+        <h2>7. Contact</h2>
+        <p>
+          Questions or privacy requests regarding FEEIT may be sent to
+          <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>FEEIT &mdash; Smart Fee Management Platform</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:feeitapplication@gmail.com">feeitapplication@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
